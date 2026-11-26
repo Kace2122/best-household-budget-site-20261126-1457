@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget for the Rivera Family</title>
+<meta name="description" content="HomeLedger keeps one household's budget in one place: income and spending for November 2026, a monthly plan, savings goals, bills and six-month reports — all working offline in the browser.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/">Home<span>Ledger</span></a>
+    <span class="tagline">One household, one shared pot — November 2026</span>
+  </div>
+  <nav class="nav" aria-label="Sections">
+    <a href="#/">Dashboard</a>
+    <a href="#/transactions">Transactions</a>
+    <a href="#/budget">Budget</a>
+    <a href="#/goals">Goals</a>
+    <a href="#/bills">Bills</a>
+    <a href="#/reports">Reports</a>
+  </nav>
+</header>
+<main id="app" aria-live="polite">
+  <noscript><p>This budget site needs JavaScript to add up your figures. Please enable it and reload.</p></noscript>
+</main>
+<footer class="foot">
+  <p>HomeLedger — a household budget site for the Rivera family. Every figure is computed from the family's own November transactions, stored on this device only. No accounts, no tracking, no network requests.</p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
